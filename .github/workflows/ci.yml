@@ -27,4 +27,3 @@ jobs:
         run: |
           node --version
           npm test
-        working-directory: events-api
